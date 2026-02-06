@@ -1,0 +1,13 @@
+{
+  "name": "product-strategist",
+  "description": "7 product strategy skills, 2 specialist agents, and 1 command for opportunity discovery, growth loops, monetization, and launch operations",
+  "version": "1.0.0",
+  "author": {
+    "name": "TJ Boudreaux",
+    "url": "https://github.com/tjboudreaux"
+  },
+  "homepage": "https://github.com/tjboudreaux/cc-plugin-product-strategist",
+  "repository": "https://github.com/tjboudreaux/cc-plugin-product-strategist",
+  "license": "MIT",
+  "keywords": ["product", "strategy", "growth", "monetization", "launch", "product-management", "growth-loops"]
+}

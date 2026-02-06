@@ -1,0 +1,21 @@
+{
+  "name": "product-strategist-marketplace",
+  "owner": {
+    "name": "TJ Boudreaux",
+    "email": "tj@tjboudreaux.com"
+  },
+  "metadata": {
+    "description": "Product Strategy Skills for Claude Code - 7 skills, 2 agents, and 1 command for product-led growth",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "product-strategist",
+      "source": "./",
+      "description": "7 product strategy skills, 2 specialist agents, and 1 command for opportunity discovery, growth loops, monetization, and launch operations",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["product", "strategy", "growth", "monetization"]
+    }
+  ]
+}
